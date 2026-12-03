@@ -25,14 +25,6 @@
       "expires_at": "2027-01-01",
       "status": "active",
       "description": "cari bug dan laporkan\nTele: @narendruy"
-    },
-    {
-      "id": "[user]hai",
-      "username": "hai",
-      "password_hash": "hai",
-      "expires_at": "2026-12-04",
-      "status": "active",
-      "description": ""
     }
   ]
 }
