@@ -1,4 +1,3 @@
-
 {
   "app": "KRESINT",
   "version": "1.0",
@@ -9,7 +8,7 @@
       "password_hash": "admin1234",
       "expires_at": "2222-11-11",
       "status": "active",
-      "description" : "Akses dasboard admin"
+      "description": "Akses dasboard admin"
     },
     {
       "id": "[user] Narendraa",
@@ -25,7 +24,15 @@
       "password_hash": "v1findbug",
       "expires_at": "2027-01-01",
       "status": "active",
-      "description" : "cari bug dan laporkan\nTele: @narendruy"
+      "description": "cari bug dan laporkan\nTele: @narendruy"
+    },
+    {
+      "id": "[user]hai",
+      "username": "hai",
+      "password_hash": "hai",
+      "expires_at": "2026-12-04",
+      "status": "active",
+      "description": ""
     }
   ]
 }
